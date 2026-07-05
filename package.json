@@ -1,0 +1,17 @@
+{
+  "name": "discord-bot-complet",
+  "version": "1.0.0",
+  "description": "Bot Discord : commandes admin, système de levels, notifications Twitch/YouTube, embeds custom",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0",
+    "xml2js": "^0.6.2"
+  }
+}
